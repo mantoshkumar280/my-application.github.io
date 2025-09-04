@@ -1,0 +1,97 @@
+/* === Global Styling === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url('https://image.slidesdocs.com/responsive-images/slides/0-blue-simple-new-product-launch-introduction-powerpoint-background_1594dc1a66__960_540.jpg') no-repeat center center/cover;
+  color: #fff;
+  text-align: center;
+}
+
+/* Overlay for Dark Effect */
+.overlay {
+  background: rgba(0, 0, 0, 0.7);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* === Header === */
+header h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+  color: #f5ba42;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+/* === About Section === */
+.about {
+  margin: 20px auto;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #f5ba42;
+}
+
+/* === Skills Section === */
+.skills {
+  margin: 20px auto;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.skills h2 {
+  font-size: 2rem;
+  color: #f5ba42;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+/* === Fun Section === */
+.fun button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #f5ba42;
+  color: black;
+  transition: background 0.3s;
+}
+
+.fun button:hover {
+  background-color: #ffc107;
+}
+
+#greetMsg {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* === Footer === */
+footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
